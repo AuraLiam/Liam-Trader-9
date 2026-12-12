@@ -1,5 +1,5 @@
 {
- "generated": 1797074246177,
+ "generated": 1797074400943,
  "usdt_dominance": 9.728,
  "btc_dominance": 54.39,
  "chg_1h": {
@@ -109,24 +109,12 @@
      "هیچ شاهد جهت‌داری نیست"
     ],
     "p": {
-     "UP": 0.191,
-     "DOWN": 0.362,
-     "FLAT": 0.447
+     "UP": 0.174,
+     "DOWN": 0.37,
+     "FLAT": 0.457
     },
-    "p_claim": 0.447,
-    "p_n": 47,
-    "ev_n": 0
-   },
-   {
-    "metric": "USDT.D",
-    "horizon_min": 120,
-    "path": "FLAT",
-    "reasons": [
-     "هیچ شاهد جهت‌داری نیست"
-    ],
-    "p": null,
-    "p_n": 23,
-    "p_why": "نمونه 23 < 25 — احتمال شمرده نمی‌شود (قانون ۱)",
+    "p_claim": 0.457,
+    "p_n": 46,
     "ev_n": 0
    },
    {
@@ -137,28 +125,16 @@
      "هیچ شاهد جهت‌داری نیست"
     ],
     "p": {
-     "UP": 0.488,
-     "DOWN": 0.22,
-     "FLAT": 0.293
+     "UP": 0.5,
+     "DOWN": 0.225,
+     "FLAT": 0.275
     },
-    "p_claim": 0.293,
-    "p_n": 41,
-    "ev_n": 0
-   },
-   {
-    "metric": "BTC.D",
-    "horizon_min": 120,
-    "path": "FLAT",
-    "reasons": [
-     "هیچ شاهد جهت‌داری نیست"
-    ],
-    "p": null,
-    "p_n": 20,
-    "p_why": "نمونه 20 < 25 — احتمال شمرده نمی‌شود (قانون ۱)",
+    "p_claim": 0.275,
+    "p_n": 40,
     "ev_n": 0
    }
   ],
-  "graded_now": 4,
+  "graded_now": 2,
   "scoreboard": {
    "BTC.D|120m": {
     "n": 1153,
@@ -383,40 +359,40 @@
   "15m": {
    "usdt": {
     "tf": "15m",
-    "bars": 2077,
+    "bars": 2078,
     "pts_per_bar": 2.0,
     "resolution_ok": true,
     "trend": "range",
-    "px": 9.733,
+    "px": 9.739,
     "threshold": 0.023,
     "threshold_stats": {
-     "n": 2076,
+     "n": 2077,
      "pctl": 0.75,
      "median": 0.011,
      "p90": 0.053
     },
-    "delta": -0.008,
+    "delta": 0.006,
     "meaningful": false,
     "regime": "RANGE",
-    "note": "USDT.D در 15m: روند range → رژیم RANGE؛ تغییر آخرین کندل -0.0080 در برابر آستانهٔ 0.0230 (صدک 0.75 همین تایم‌فریم)"
+    "note": "USDT.D در 15m: روند range → رژیم RANGE؛ تغییر آخرین کندل +0.0060 در برابر آستانهٔ 0.0230 (صدک 0.75 همین تایم‌فریم)"
    },
    "btc_d": {
     "tf": "15m",
-    "bars": 2077,
+    "bars": 2078,
     "pts_per_bar": 2.0,
     "resolution_ok": true,
     "trend": "range",
-    "px": 54.36,
+    "px": 54.35,
     "threshold": 0.04,
     "threshold_stats": {
-     "n": 2076,
+     "n": 2077,
      "pctl": 0.75,
      "median": 0.02,
      "p90": 0.1
     },
-    "delta": 0.0,
+    "delta": -0.01,
     "meaningful": false,
-    "note": "BTC.D در 15m: روند range؛ تغییر آخرین کندل +0.0000"
+    "note": "BTC.D در 15m: روند range؛ تغییر آخرین کندل -0.0100"
    }
   },
   "1h": {
@@ -510,9 +486,21 @@
   },
   "cause": {
    "1h": {
-    "cause": "INSUFFICIENT",
+    "cause": "NEW_MONEY",
+    "why": "کلِ عرضهٔ استیبل بالا رفته — پولِ تازه وارد شده و هنوز نخریده",
     "window_min": 60,
-    "why": "نقطهٔ دارای عرضه در دو سرِ پنجرهٔ 60د نیست — عدد ساخته نمی‌شود (قانون ۰۱ بند ۱)"
+    "d_usdt_d": -0.013,
+    "d_stable_d": -0.019,
+    "supply_growth": {
+     "USDT": 0.002626,
+     "USDC": 0.002442
+    },
+    "supply_growth_total": 0.002573,
+    "mcap_growth": 0.003961,
+    "usdt_d": 9.728,
+    "stable_d": 13.676,
+    "misleading": true,
+    "coverage": "فقط USDT و USDC — منبع فقط همین دو را در سهم‌های ده‌تایی گزارش می‌کند؛ DAI و بقیه شمرده نمی‌شوند"
    },
    "4h": {
     "cause": "INSUFFICIENT",
@@ -522,9 +510,19 @@
   },
   "regime": {
    "1h": {
-    "bias": "INSUFFICIENT",
+    "bias": "NEUTRAL",
+    "why": "STABLE.D تقریباً ثابت (-0.019، زیر میانهٔ 0.028) — بستر جهت نمی‌دهد",
     "window_min": 60,
-    "why": "نقطهٔ دارای استیبل در دو سرِ پنجرهٔ 60د نیست"
+    "threshold": 0.028,
+    "stable_d": 13.676,
+    "d_stable_d": -0.019,
+    "usdt_d": 9.728,
+    "d_usdt_d": -0.013,
+    "cause": "NEW_MONEY",
+    "cause_why": "کلِ عرضهٔ استیبل بالا رفته — پولِ تازه وارد شده و هنوز نخریده",
+    "naive_usdt_only": "NEUTRAL",
+    "disagrees_with_naive": false,
+    "coverage": "فقط USDT و USDC — منبع فقط همین دو را در سهم‌های ده‌تایی گزارش می‌کند؛ DAI و بقیه شمرده نمی‌شوند"
    },
    "4h": {
     "bias": "INSUFFICIENT",
