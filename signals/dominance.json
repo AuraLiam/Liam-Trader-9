@@ -1,5 +1,5 @@
 {
- "generated": 1797484831978,
+ "generated": 1797485018970,
  "usdt_dominance": 10.127,
  "btc_dominance": 53.44,
  "chg_1h": {
@@ -11,16 +11,16 @@
   "btc": 0.08
  },
  "points": 4000,
- "verdict": "USDT.D خنثی است؛ رویدادهای کلان پیش رو: MPC Official Bank Rate Votes (6.7س) + Official Bank Rate (6.7س) + Main Refinancing Rate (7.9س) — نزدیکشان سایز کوچک؛ رژیم ساختاری: BEARISH (USDT.D ساختار ۱س up · ۴س up)؛ کل ارزش بازار عوض شده، نه عرضهٔ تتر — بازار بالا رفته و سهم تتر خودبه‌خود کم شده؛ کارنامهٔ پیش‌بینی: 5587/11862 (47٪)؛ بنچمارکِ همیشه‌تخت 39٪",
+ "verdict": "USDT.D خنثی است؛ رویدادهای کلان پیش رو: MPC Official Bank Rate Votes (6.6س) + Official Bank Rate (6.6س) + Main Refinancing Rate (7.9س) — نزدیکشان سایز کوچک؛ رژیم ساختاری: BEARISH (USDT.D ساختار ۱س up · ۴س up)؛ کل ارزش بازار عوض شده، نه عرضهٔ تتر — بازار بالا رفته و سهم تتر خودبه‌خود کم شده؛ کارنامهٔ پیش‌بینی: 5587/11862 (47٪)؛ بنچمارکِ همیشه‌تخت 39٪؛ بسترِ استیبل: LONG_BTC_ONLY",
  "macro": [
   {
    "title": "MPC Official Bank Rate Votes",
-   "in_hours": 6.7,
+   "in_hours": 6.6,
    "country": "GBP"
   },
   {
    "title": "Official Bank Rate",
-   "in_hours": 6.7,
+   "in_hours": 6.6,
    "country": "GBP"
   },
   {
@@ -30,7 +30,7 @@
   },
   {
    "title": "BOJ Policy Rate",
-   "in_hours": 22.2,
+   "in_hours": 22.1,
    "country": "JPY"
   }
  ],
@@ -527,9 +527,21 @@
     "why": "نقطهٔ دارای عرضه در دو سرِ پنجرهٔ 60د نیست — عدد ساخته نمی‌شود (قانون ۰۱ بند ۱)"
    },
    "4h": {
-    "cause": "INSUFFICIENT",
+    "cause": "NEW_MONEY",
+    "why": "کلِ عرضهٔ استیبل بالا رفته — پولِ تازه وارد شده و هنوز نخریده",
     "window_min": 240,
-    "why": "نقطهٔ دارای عرضه در دو سرِ پنجرهٔ 240د نیست — عدد ساخته نمی‌شود (قانون ۰۱ بند ۱)"
+    "d_usdt_d": -0.08,
+    "d_stable_d": -0.112,
+    "supply_growth": {
+     "USDT": 0.001433,
+     "USDC": 0.001491
+    },
+    "supply_growth_total": 0.001449,
+    "mcap_growth": 0.009301,
+    "usdt_d": 10.127,
+    "stable_d": 14.208,
+    "misleading": true,
+    "coverage": "فقط USDT و USDC — منبع فقط همین دو را در سهم‌های ده‌تایی گزارش می‌کند؛ DAI و بقیه شمرده نمی‌شوند"
    }
   },
   "regime": {
@@ -539,14 +551,34 @@
     "why": "نقطهٔ دارای استیبل در دو سرِ پنجرهٔ 60د نیست"
    },
    "4h": {
-    "bias": "INSUFFICIENT",
+    "bias": "LONG_BIAS",
+    "why": "STABLE.D از 14.320 به 14.208 آمد (-0.112، بزرگ‌تر از میانهٔ 0.049) — پول از حاشیه به دارایی رفته، ریسک‌آن",
     "window_min": 240,
-    "why": "نقطهٔ دارای استیبل در دو سرِ پنجرهٔ 240د نیست"
+    "threshold": 0.049,
+    "stable_d": 14.208,
+    "d_stable_d": -0.112,
+    "usdt_d": 10.127,
+    "d_usdt_d": -0.08,
+    "cause": "NEW_MONEY",
+    "cause_why": "کلِ عرضهٔ استیبل بالا رفته — پولِ تازه وارد شده و هنوز نخریده",
+    "naive_usdt_only": "LONG_BIAS",
+    "disagrees_with_naive": false,
+    "coverage": "فقط USDT و USDC — منبع فقط همین دو را در سهم‌های ده‌تایی گزارش می‌کند؛ DAI و بقیه شمرده نمی‌شوند"
    }
   },
   "alt_stance": {
-   "stance": "INSUFFICIENT",
-   "why": "نقطهٔ دارای استیبل در دو سرِ پنجرهٔ 240د نیست"
+   "stance": "LONG_BTC_ONLY",
+   "why": "پول وارد شده ولی BTC.D بالا — پول به بیت‌کوین می‌رود نه آلت",
+   "bias": "LONG_BIAS",
+   "d_btc_d": 0.08,
+   "cause": "NEW_MONEY",
+   "disagrees_with_naive": false,
+   "stable_d": 14.208,
+   "d_stable_d": -0.112,
+   "usdt_d": 10.127,
+   "d_usdt_d": -0.08,
+   "window_min": 240,
+   "coverage": "فقط USDT و USDC — منبع فقط همین دو را در سهم‌های ده‌تایی گزارش می‌کند؛ DAI و بقیه شمرده نمی‌شوند"
   }
  }
 }
