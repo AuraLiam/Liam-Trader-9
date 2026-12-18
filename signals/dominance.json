@@ -1,17 +1,17 @@
 {
- "generated": 1797570842670,
- "usdt_dominance": 10.141,
- "btc_dominance": 53.0,
+ "generated": 1797571581463,
+ "usdt_dominance": 10.138,
+ "btc_dominance": 53.03,
  "chg_1h": {
-  "usdt": 0.005,
-  "btc": -0.01
+  "usdt": 0.018,
+  "btc": -0.02
  },
  "chg_4h": {
-  "usdt": 0.117,
-  "btc": -0.18
+  "usdt": 0.114,
+  "btc": -0.15
  },
  "points": 4000,
- "verdict": "USDT.D خنثی است؛ رژیم ساختاری: RANGE (USDT.D ساختار ۱س range · ۴س up · BTC.D ۱س down)؛ کل ارزش بازار عوض شده، نه عرضهٔ تتر — بازار ریخته و سهم تتر خودبه‌خود بالا رفته (ریزشِ واقعی)؛ کارنامهٔ پیش‌بینی: 5602/11906 (47٪)؛ بنچمارکِ همیشه‌تخت 41٪؛ بسترِ استیبل: SHORT_ALT",
+ "verdict": "USDT.D خنثی است؛ رژیم ساختاری: RANGE (USDT.D ساختار ۱س range · ۴س up · BTC.D ۱س down)؛ کل ارزش بازار عوض شده، نه عرضهٔ تتر — بازار ریخته و سهم تتر خودبه‌خود بالا رفته (ریزشِ واقعی)؛ کارنامهٔ پیش‌بینی: 5602/11910 (47٪)؛ بنچمارکِ همیشه‌تخت 41٪",
  "macro": [],
  "calendar_ok": true,
  "calendar_why": null,
@@ -101,48 +101,81 @@
   "made_now": [
    {
     "metric": "USDT.D",
-    "horizon_min": 240,
+    "horizon_min": 30,
+    "path": "FLAT",
+    "reasons": [
+     "شواهد ناهم‌جهت یا ناکافی (1↑/0↓)"
+    ],
+    "p": {
+     "UP": 0.15,
+     "DOWN": 0.1,
+     "FLAT": 0.75
+    },
+    "p_claim": 0.75,
+    "p_n": 40,
+    "ev_n": 1
+   },
+   {
+    "metric": "USDT.D",
+    "horizon_min": 120,
     "path": "FLAT",
     "reasons": [
      "شواهد ناهم‌جهت یا ناکافی (1↑/0↓)"
     ],
     "p": null,
-    "p_n": 10,
-    "p_why": "نمونه 10 < 25 — احتمال شمرده نمی‌شود (قانون ۱)",
+    "p_n": 18,
+    "p_why": "نمونه 18 < 25 — احتمال شمرده نمی‌شود (قانون ۱)",
     "ev_n": 1
    },
    {
     "metric": "BTC.D",
-    "horizon_min": 240,
+    "horizon_min": 30,
     "path": "DOWN",
     "reasons": [
-     "دلتای ۴س BTC.D = -0.180",
+     "دلتای ۴س BTC.D = -0.150",
      "ساختار ۱س BTC.D: down"
     ],
     "hist": {
-     "n": 3,
-     "hit_pct": 33.3
+     "n": 11,
+     "hit_pct": 45.5
     },
     "p": null,
-    "p_n": 3,
-    "p_why": "نمونه 3 < 25 — احتمال شمرده نمی‌شود (قانون ۱)",
+    "p_n": 11,
+    "p_why": "نمونه 11 < 25 — احتمال شمرده نمی‌شود (قانون ۱)",
+    "ev_n": 2
+   },
+   {
+    "metric": "BTC.D",
+    "horizon_min": 120,
+    "path": "DOWN",
+    "reasons": [
+     "دلتای ۴س BTC.D = -0.150",
+     "ساختار ۱س BTC.D: down"
+    ],
+    "hist": {
+     "n": 5,
+     "hit_pct": 60.0
+    },
+    "p": null,
+    "p_n": 5,
+    "p_why": "نمونه 5 < 25 — احتمال شمرده نمی‌شود (قانون ۱)",
     "ev_n": 2
    }
   ],
-  "graded_now": 2,
+  "graded_now": 4,
   "scoreboard": {
    "BTC.D|120m": {
-    "n": 1176,
+    "n": 1177,
     "hit": 318,
     "hit_pct": 27.0,
-    "dir_n": 5,
-    "dir_hit_pct": 60.0,
-    "baseline_flat_pct": 8.0,
-    "skill": 19.0,
+    "dir_n": 6,
+    "dir_hit_pct": 50.0,
+    "baseline_flat_pct": 11.5,
+    "skill": 15.5,
     "brier": 0.6789,
     "brier_n": 794,
-    "brier_climate": 0.5704,
-    "brier_skill": -0.1085
+    "brier_climate": 0.5954,
+    "brier_skill": -0.0835
    },
    "BTC.D|1440m": {
     "n": 92,
@@ -163,30 +196,30 @@
     "skill": 10.4
    },
    "BTC.D|30m": {
-    "n": 4147,
+    "n": 4148,
     "hit": 1757,
     "hit_pct": 42.4,
     "dir_n": 14,
     "dir_hit_pct": 42.9,
-    "baseline_flat_pct": 30.9,
-    "skill": 11.5,
+    "baseline_flat_pct": 30.4,
+    "skill": 12.0,
     "brier": 0.6468,
-    "brier_n": 3161,
-    "brier_climate": 0.6658,
-    "brier_skill": 0.019
+    "brier_n": 3162,
+    "brier_climate": 0.6653,
+    "brier_skill": 0.0185
    },
    "USDT.D|120m": {
-    "n": 1176,
+    "n": 1177,
     "hit": 531,
-    "hit_pct": 45.2,
-    "dir_n": 7,
-    "dir_hit_pct": 14.3,
-    "baseline_flat_pct": 24.0,
-    "skill": 21.2,
+    "hit_pct": 45.1,
+    "dir_n": 8,
+    "dir_hit_pct": 12.5,
+    "baseline_flat_pct": 26.9,
+    "skill": 18.2,
     "brier": 0.6194,
     "brier_n": 509,
-    "brier_climate": 0.6536,
-    "brier_skill": 0.0342
+    "brier_climate": 0.6605,
+    "brier_skill": 0.0411
    },
    "USDT.D|1440m": {
     "n": 92,
@@ -207,17 +240,17 @@
     "skill": 25.3
    },
    "USDT.D|30m": {
-    "n": 4147,
+    "n": 4148,
     "hit": 2593,
     "hit_pct": 62.5,
     "dir_n": 16,
     "dir_hit_pct": 25.0,
-    "baseline_flat_pct": 72.7,
-    "skill": -10.2,
-    "brier": 0.3601,
-    "brier_n": 3251,
-    "brier_climate": 0.4339,
-    "brier_skill": 0.0738
+    "baseline_flat_pct": 71.4,
+    "skill": -8.9,
+    "brier": 0.3605,
+    "brier_n": 3252,
+    "brier_climate": 0.4489,
+    "brier_skill": 0.0884
    }
   },
   "open": 8
@@ -231,16 +264,16 @@
    "status": "OK",
    "minutes": 240,
    "usdt_d_from": 10.024,
-   "usdt_d_to": 10.141,
-   "d_dom_pct": 1.16,
-   "supply_effect_pct": 0.132,
-   "mcap_effect_pct": 1.028,
-   "supply_share": 0.114,
-   "mcap_share": 0.886,
+   "usdt_d_to": 10.138,
+   "d_dom_pct": 1.131,
+   "supply_effect_pct": 0.39,
+   "mcap_effect_pct": 0.741,
+   "supply_share": 0.345,
+   "mcap_share": 0.655,
    "supply_usd_from": 170835720166,
-   "supply_usd_to": 171061824308,
+   "supply_usd_to": 171502876510,
    "mcap_usd_from": 1704266960952,
-   "mcap_usd_to": 1686833885297,
+   "mcap_usd_to": 1691683532351,
    "label": "MARKET_DRIVEN",
    "story": "کل ارزش بازار عوض شده، نه عرضهٔ تتر — بازار ریخته و سهم تتر خودبه‌خود بالا رفته (ریزشِ واقعی)",
    "limit": "عرضهٔ تتر مستقیم خوانده نشده؛ از نسبت × کل بازار ساخته شده. شاهد است نه دروازه (قانون ۰۳)."
@@ -249,28 +282,28 @@
    "status": "OK",
    "minutes": 1440,
    "usdt_d_from": 10.127,
-   "usdt_d_to": 10.141,
-   "d_dom_pct": 0.138,
-   "supply_effect_pct": -0.175,
-   "mcap_effect_pct": 0.313,
-   "supply_share": 0.359,
-   "mcap_share": 0.641,
+   "usdt_d_to": 10.138,
+   "d_dom_pct": 0.109,
+   "supply_effect_pct": 0.082,
+   "mcap_effect_pct": 0.026,
+   "supply_share": 0.757,
+   "mcap_share": 0.243,
    "supply_usd_from": 171361953699,
-   "supply_usd_to": 171061824308,
+   "supply_usd_to": 171502876510,
    "mcap_usd_from": 1692129492438,
-   "mcap_usd_to": 1686833885297,
-   "label": "MIXED",
-   "story": "هر دو ریشه هم‌زمان اثر دارند — تفسیر یک‌طرفه ممنوع",
+   "mcap_usd_to": 1691683532351,
+   "label": "SUPPLY_DRIVEN",
+   "story": "عرضهٔ تتر عوض شده، نه قیمتِ بازار — تترِ تازه وارد شده (باروتِ خشک؛ خودش ریزش نیست)",
    "limit": "عرضهٔ تتر مستقیم خوانده نشده؛ از نسبت × کل بازار ساخته شده. شاهد است نه دروازه (قانون ۰۳)."
   },
   "stable_split": {
    "240m": {
     "status": "OK",
     "minutes": 240,
-    "usdt_d_delta": 0.117,
-    "usdc_d_delta": 0.045,
-    "usdt_d": 10.141,
-    "usdc_d": 4.094,
+    "usdt_d_delta": 0.114,
+    "usdc_d_delta": 0.043,
+    "usdt_d": 10.138,
+    "usdc_d": 4.092,
     "label": "RISK_OFF",
     "story": "هر دو استیبل بالا — فرار از ریسکِ واقعی، نه چرخش بین استیبل‌ها",
     "limit": "شاهد است نه دروازه؛ منبع: CoinGecko global."
@@ -278,10 +311,10 @@
    "1440m": {
     "status": "OK",
     "minutes": 1440,
-    "usdt_d_delta": 0.014,
-    "usdc_d_delta": 0.013,
-    "usdt_d": 10.141,
-    "usdc_d": 4.094,
+    "usdt_d_delta": 0.011,
+    "usdc_d_delta": 0.011,
+    "usdt_d": 10.138,
+    "usdc_d": 4.092,
     "label": "FLAT",
     "story": "هیچ‌کدام از دو استیبل تکان معناداری نخوردند",
     "limit": "شاهد است نه دروازه؛ منبع: CoinGecko global."
@@ -291,13 +324,13 @@
    "240m": {
     "status": "OK",
     "minutes": 240,
-    "total_pct": -1.023,
-    "total2_pct": -0.642,
-    "total3_pct": -0.371,
-    "gap_t3_total": 0.652,
-    "total_usd": 1686833885297,
-    "total2_usd": 792811926090,
-    "total3_usd": 618899352515,
+    "total_pct": -0.738,
+    "total2_pct": -0.42,
+    "total3_pct": -0.139,
+    "gap_t3_total": 0.599,
+    "total_usd": 1691683532351,
+    "total2_usd": 794583755145,
+    "total3_usd": 620340351313,
     "label": "ALT_BREADTH",
     "story": "آلت‌ها از کل بازار جلوترند — رشد عرضی است، نه فقط سرهای بزرگ",
     "limit": "توصیفی است، نه دروازه؛ از همان فراخوان جهانی ساخته شده و منبع تازه‌ای ادعا نمی‌کند."
@@ -305,15 +338,15 @@
    "1440m": {
     "status": "OK",
     "minutes": 1440,
-    "total_pct": -0.313,
-    "total2_pct": 0.629,
-    "total3_pct": 0.233,
-    "gap_t3_total": 0.546,
-    "total_usd": 1686833885297,
-    "total2_usd": 792811926090,
-    "total3_usd": 618899352515,
-    "label": "ALT_BREADTH",
-    "story": "آلت‌ها از کل بازار جلوترند — رشد عرضی است، نه فقط سرهای بزرگ",
+    "total_pct": -0.026,
+    "total2_pct": 0.854,
+    "total3_pct": 0.467,
+    "gap_t3_total": 0.493,
+    "total_usd": 1691683532351,
+    "total2_usd": 794583755145,
+    "total3_usd": 620340351313,
+    "label": "BROAD",
+    "story": "کل بازار و آلت‌ها تقریباً هم‌قدم‌اند",
     "limit": "توصیفی است، نه دروازه؛ از همان فراخوان جهانی ساخته شده و منبع تازه‌ای ادعا نمی‌کند."
    }
   }
@@ -340,40 +373,40 @@
   "15m": {
    "usdt": {
     "tf": "15m",
-    "bars": 2150,
+    "bars": 2151,
     "pts_per_bar": 2.0,
     "resolution_ok": true,
     "trend": "up",
-    "px": 10.12,
+    "px": 10.141,
     "threshold": 0.025,
     "threshold_stats": {
-     "n": 2149,
+     "n": 2150,
      "pctl": 0.75,
      "median": 0.011,
      "p90": 0.06
     },
-    "delta": -0.016,
+    "delta": 0.021,
     "meaningful": false,
     "regime": "BEARISH",
-    "note": "USDT.D در 15m: روند up → رژیم BEARISH؛ تغییر آخرین کندل -0.0160 در برابر آستانهٔ 0.0250 (صدک 0.75 همین تایم‌فریم)"
+    "note": "USDT.D در 15m: روند up → رژیم BEARISH؛ تغییر آخرین کندل +0.0210 در برابر آستانهٔ 0.0250 (صدک 0.75 همین تایم‌فریم)"
    },
    "btc_d": {
     "tf": "15m",
-    "bars": 2150,
+    "bars": 2151,
     "pts_per_bar": 2.0,
     "resolution_ok": true,
     "trend": "down",
-    "px": 53.05,
+    "px": 53.0,
     "threshold": 0.04,
     "threshold_stats": {
-     "n": 2149,
+     "n": 2150,
      "pctl": 0.75,
      "median": 0.02,
      "p90": 0.11
     },
-    "delta": 0.04,
+    "delta": -0.05,
     "meaningful": true,
-    "note": "BTC.D در 15m: روند down؛ تغییر آخرین کندل +0.0400"
+    "note": "BTC.D در 15m: روند down؛ تغییر آخرین کندل -0.0500"
    }
   },
   "1h": {
@@ -460,10 +493,10 @@
   "boundary": "شاهد است نه دروازه در مسیر سیگنالِ زندهٔ پنل (قانون ۰۳)؛ در موتور شورتِ داشبورد با دستور صریح حمید (۸ سپتامبر) دروازه است.",
   "method": "چرخش فقط روی **عرضه** دیده می‌شود نه روی نسبت — دو نسبت مخرجِ مشترک دارند و ریزشِ بازار هر دو را با هم بالا می‌برد (همبستگیِ نسبت‌ها +۰.۹۸۹).",
   "measured": "۸ سپتامبر روی ۲٬۸۶۶ نقطه (۲۹ اوت–۸ سپتامبر): از ۵۶ موردِ رشدِ USDT.D در افق ۱س، صفر مورد چرخش بود و ۳۲ مورد (۵۷٪) ریزشِ مخرج. یعنی چرخش در این پنجره رخ نداده — نه این‌که ناممکن باشد.",
-  "stable_d": 14.235,
+  "stable_d": 14.23,
   "parts": {
-   "USDT": 10.141,
-   "USDC": 4.094
+   "USDT": 10.138,
+   "USDC": 4.092
   },
   "cause": {
    "1h": {
@@ -472,21 +505,9 @@
     "why": "نقطهٔ دارای عرضه در دو سرِ پنجرهٔ 60د نیست — عدد ساخته نمی‌شود (قانون ۰۱ بند ۱)"
    },
    "4h": {
-    "cause": "NEW_MONEY",
-    "why": "کلِ عرضهٔ استیبل بالا رفته — پولِ تازه وارد شده و هنوز نخریده",
+    "cause": "INSUFFICIENT",
     "window_min": 240,
-    "d_usdt_d": 0.117,
-    "d_stable_d": 0.162,
-    "supply_growth": {
-     "USDT": 0.001323,
-     "USDC": 0.000771
-    },
-    "supply_growth_total": 0.001164,
-    "mcap_growth": -0.010282,
-    "usdt_d": 10.141,
-    "stable_d": 14.235,
-    "misleading": true,
-    "coverage": "فقط USDT و USDC — منبع فقط همین دو را در سهم‌های ده‌تایی گزارش می‌کند؛ DAI و بقیه شمرده نمی‌شوند"
+    "why": "نقطهٔ دارای عرضه در دو سرِ پنجرهٔ 240د نیست — عدد ساخته نمی‌شود (قانون ۰۱ بند ۱)"
    }
   },
   "regime": {
@@ -496,34 +517,14 @@
     "why": "نقطهٔ دارای استیبل در دو سرِ پنجرهٔ 60د نیست"
    },
    "4h": {
-    "bias": "SHORT_BIAS",
-    "why": "STABLE.D از 14.073 به 14.235 رفت (+0.162، بالاتر از میانهٔ 0.045) — سهمِ نقدِ نشسته بیشتر شده، ریسک‌آف",
+    "bias": "INSUFFICIENT",
     "window_min": 240,
-    "threshold": 0.045,
-    "stable_d": 14.235,
-    "d_stable_d": 0.162,
-    "usdt_d": 10.141,
-    "d_usdt_d": 0.117,
-    "cause": "NEW_MONEY",
-    "cause_why": "کلِ عرضهٔ استیبل بالا رفته — پولِ تازه وارد شده و هنوز نخریده",
-    "naive_usdt_only": "SHORT_BIAS",
-    "disagrees_with_naive": false,
-    "coverage": "فقط USDT و USDC — منبع فقط همین دو را در سهم‌های ده‌تایی گزارش می‌کند؛ DAI و بقیه شمرده نمی‌شوند"
+    "why": "نقطهٔ دارای استیبل در دو سرِ پنجرهٔ 240د نیست"
    }
   },
   "alt_stance": {
-   "stance": "SHORT_ALT",
-   "why": "پول به استیبل رفته — ریسک‌آف",
-   "bias": "SHORT_BIAS",
-   "d_btc_d": -0.18,
-   "cause": "NEW_MONEY",
-   "disagrees_with_naive": false,
-   "stable_d": 14.235,
-   "d_stable_d": 0.162,
-   "usdt_d": 10.141,
-   "d_usdt_d": 0.117,
-   "window_min": 240,
-   "coverage": "فقط USDT و USDC — منبع فقط همین دو را در سهم‌های ده‌تایی گزارش می‌کند؛ DAI و بقیه شمرده نمی‌شوند"
+   "stance": "INSUFFICIENT",
+   "why": "نقطهٔ دارای استیبل در دو سرِ پنجرهٔ 240د نیست"
   }
  }
 }
