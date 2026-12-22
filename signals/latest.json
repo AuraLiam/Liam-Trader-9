@@ -48,19 +48,31 @@
    "stage": "ARMED"
   },
   {
-   "sym": "LOKAUSDT",
-   "tf": "5m",
-   "dir": "LONG",
-   "strategy": "smc",
-   "strategyName": "کانال + اردر بلاک",
-   "price": 0.1236,
-   "now": 0.1236,
+   "sym": "WUSDT",
+   "tf": "15m",
+   "dir": "SHORT",
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "price": 0.006087,
+   "now": 0.006087,
    "distancePct": 0.0,
-   "why": "قانون تأییدشدهٔ بک‌تست منفی است (-1.02R: لانگ همسو با بیت‌کوین، بیت‌کوین صعودی، جای حرکت بیش از ۱.۵ برابر)",
+   "why": "اتاق یادگیری مخالف است — 51 مورد مشابه، برد 23.5٪، انتظار -0.33R",
    "stage": "ARMED"
   },
   {
-   "sym": "SPCXBUSDT",
+   "sym": "STOUSDT",
+   "tf": "15m",
+   "dir": "LONG",
+   "strategy": "smc",
+   "strategyName": "کانال + اردر بلاک",
+   "price": 0.01646,
+   "now": 0.01646,
+   "distancePct": 0.0,
+   "why": "قانون تأییدشدهٔ بک‌تست منفی است (-0.51R: لانگ همسو با بیت‌کوین، بیت‌کوین صعودی)",
+   "stage": "ARMED"
+  },
+  {
+   "sym": "BNCBUSDT",
    "tf": "15m",
    "dir": "SHORT",
    "strategy": "smc",
@@ -324,8 +336,8 @@
    "stage": "ARMED"
   },
   {
-   "sym": "SNXXBUSDT",
-   "tf": "5m",
+   "sym": "SEIUSDT",
+   "tf": "15m",
    "dir": "SHORT",
    "strategy": "ibs",
    "strategyName": "IBS + پولبک",
@@ -1084,8 +1096,8 @@
    "skip": null,
    "lastClose": 1797931500000,
    "ob": {
-    "low": 36.65,
-    "high": 36.76
+    "low": 0.9246,
+    "high": 0.9271
    },
    "choch": 0,
    "barsAgo": 9,
@@ -1093,10 +1105,10 @@
    "nearOB": 0,
    "elite": false,
    "learning": {
-    "verdict": "good",
-    "n": 26,
-    "hit": 34.6,
-    "ev": 0.173
+    "verdict": "flat",
+    "n": 90,
+    "hit": 32.2,
+    "ev": 0.028
    },
    "trend4": "range",
    "trend1": "up",
@@ -1289,14 +1301,14 @@
   {
    "strategy": "ibs",
    "strategyName": "IBS + پولبک",
-   "sym": "XAUTUSDT",
+   "sym": "GIGGLEUSDT",
    "tf": "15m",
    "stage": "SIGNAL",
    "dir": "SHORT",
-   "entry": 3588.32,
-   "sl": 3600.0679,
-   "tp1": 3570.69815,
-   "tp2": 3558.950250000001,
+   "entry": 17.72,
+   "sl": 18.00686,
+   "tp1": 17.28971,
+   "tp2": 17.00285,
    "rr": 1.5,
    "price": 3579.56,
    "conf": null,
@@ -1579,13 +1591,241 @@
    "skip": null,
    "lastClose": 1797930000000,
    "ob": {
+    "low": 17.72,
+    "high": 17.81
+   },
+   "choch": 0,
+   "barsAgo": 12,
+   "inOB": 1,
+   "nearOB": 0,
+   "learned": {
+    "boost": 0.257,
+    "rules": [
+     {
+      "rule": "شورت خلاف بیت‌کوین",
+      "delta": 0.257
+     }
+    ]
+   },
+   "elite": true,
+   "learning": {
+    "verdict": "flat",
+    "n": 68,
+    "hit": 32.4,
+    "ev": 0.0
+   },
+   "trend4": "down",
+   "trend1": "range",
+   "trend_mode": "with-trend",
+   "liq_map": {
+    "magnet": "below",
+    "above": [
+     {
+      "price": 17.73772,
+      "pct_away": 0.1,
+      "score": 50
+     },
+     {
+      "price": 17.77316,
+      "pct_away": 0.3,
+      "score": 54
+     }
+    ],
+    "below": [
+     {
+      "price": 17.66684,
+      "pct_away": -0.3,
+      "score": 52
+     },
+     {
+      "price": 17.4542,
+      "pct_away": -1.5,
+      "score": 44
+     }
+    ]
+   },
+   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +0.1٪ (شدت 50) · پایین در -0.3٪ (شدت 52) — آهن‌ربای لیکویید هم‌جهت فروش",
+   "sync": {
+    "price": 17.78,
+    "dist_pct": -0.34
+   },
+   "premortem": {
+    "pro": [
+     "استاپ 0.81٪ بیرون نویز ۱۵د (ATR 0.63٪)",
+     "روند ۱۵د هم‌جهت (down)",
+     "RSI ۱۵د سالم (51)",
+     "آهن‌ربای نقدینگی هم‌جهت"
+    ],
+    "con": [
+     "رژیم ساختاری دامیننس BULLISH — USDT.D ساختار ۱س down · ۴س range"
+    ],
+    "pro_w": 5,
+    "con_w": 2,
+    "issue": true,
+    "note": "⚖️ بازجویی ۱۵د (وزنی): 5 امتیاز تارگت / 2 امتیاز استاپ — صادر شد",
+    "price": 17.73,
+    "patterns": {
+     "by_tf": {},
+     "align": null,
+     "note": null,
+     "best": null
+    },
+    "noise_stop": false,
+    "ob_ctx": null,
+    "fib": null,
+    "tv": {
+     "ema200_align": null,
+     "supertrend_align": "with",
+     "ict_align": null
+    },
+    "dom_tf": {
+     "tf_asked": "15m",
+     "tf_used": "15m",
+     "same_tf": true,
+     "regime": "RANGE",
+     "delta": -0.04,
+     "threshold": 0.027,
+     "meaningful": true,
+     "why": "USDT.D در 15m: روند range → رژیم RANGE؛ تغییر آخرین کندل -0.0400 در برابر آستانهٔ 0.0270 (صدک 0.75 همین تایم‌فریم)",
+     "aligned": false,
+     "basis": "delta"
+    }
+   },
+   "phoenix": {
+    "score": 0.1481,
+    "label": "بی‌نظر",
+    "posture": "فقط پیپر / نظارت",
+    "note": "",
+    "for": 8,
+    "against": 3,
+    "abstain": 0,
+    "voters": 12,
+    "top_for": [
+     "حوت: کیفیت 76 · ستاپ نخبه",
+     "اسد: ورود داخل اردر بلاک"
+    ],
+    "top_against": [
+     "عقرب: دامیننس هم‌تراز 15m خلاف (RANGE)",
+     "جوزا: بستر BTC خلاف: رژیم BULLISH · الگوی BTC —"
+    ],
+    "votes": {
+     "scorpio": {
+      "v": -0.8,
+      "w": 0.6846,
+      "why": "دامیننس هم‌تراز 15m خلاف (RANGE)"
+     },
+     "gemini": {
+      "v": -0.6,
+      "w": 0.7052,
+      "why": "بستر BTC خلاف: رژیم BULLISH · الگوی BTC —"
+     },
+     "taurus": {
+      "v": 0.35,
+      "w": 0.7988,
+      "why": "فقط ۴س هم‌جهت — خلاف روند در دیگری"
+     },
+     "aries": {
+      "v": 0.3,
+      "w": 0.6,
+      "why": "پولبک هم‌جهت روند، ایمپالس اندازه‌گیری نشده"
+     },
+     "leo": {
+      "v": 0.6,
+      "w": 0.7682,
+      "why": "ورود داخل اردر بلاک"
+     },
+     "cancer": {
+      "v": 0.5,
+      "w": 0.926,
+      "why": "آهن‌ربای نقدینگی هم‌جهت (below)"
+     },
+     "pisces": {
+      "v": 0.6,
+      "w": 0.8801,
+      "why": "کیفیت 76 · ستاپ نخبه"
+     },
+     "libra": {
+      "v": 0.1,
+      "w": 0.884,
+      "why": "کارمزد 0.18R · RR 1.5"
+     },
+     "capricorn": {
+      "v": 0.0,
+      "w": 0.9554,
+      "why": "کارنامه خنثی: 68 مورد، انتظار +0.00R"
+     },
+     "virgo": {
+      "v": 0.25,
+      "w": 0.9767,
+      "why": "کندل پشتیبان mexc-perp · هم‌زمان (-0.34٪) · ستاپ 12 کندل قدیمی"
+     },
+     "sagittarius": {
+      "v": -0.25,
+      "w": 0.18,
+      "why": "اجماع خبری خلاف (دیدگاه · بی‌وزن)"
+     },
+     "aquarius": {
+      "v": 0.2,
+      "w": 0.18,
+      "why": "داغی 33 · فاندینگ +0.190٪ — جمعیت سمتِ مقابل · ترس‌وطمع 12"
+     }
+    },
+    "at": 1797931763892,
+    "sym": "GIGGLEUSDT",
+    "tf": "15m",
+    "dir": "SHORT",
+    "advisory": true
+   },
+   "geo": {
+    "mult": 2.0,
+    "size_mult": 0.5,
+    "base": {
+     "sl": 17.863429999999997,
+     "tp1": 17.504855,
+     "tp2": 17.361425000000004
+    }
+   },
+   "tg_msg_id": 69195
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "UNIUSDT",
+   "tf": "15m",
+   "stage": "SIGNAL",
+   "dir": "SHORT",
+   "entry": 4.2745,
+   "sl": 4.293842999999999,
+   "tp1": 4.245485500000001,
+   "tp2": 4.226142500000002,
+   "rr": 1.5,
+   "price": 4.261,
+   "conf": null,
+   "ev": null,
+   "quality": 64,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": null,
+   "skip": null,
+   "lastClose": 1797929100000,
+   "ob": {
     "low": 4.268,
     "high": 4.281
    },
    "choch": 0,
-   "barsAgo": 15,
-   "inOB": 1,
-   "nearOB": 0,
+   "barsAgo": 14,
+   "inOB": 0,
+   "nearOB": 1,
    "learned": {
     "boost": 0.257,
     "rules": [
@@ -1606,7 +1846,7 @@
    "trend1": "down",
    "trend_mode": "with-trend",
    "liq_map": {
-    "magnet": "balanced",
+    "magnet": "above",
     "above": [
      {
       "price": 4.280276,
@@ -1724,7 +1964,7 @@
   {
    "strategy": "ibs",
    "strategyName": "IBS + پولبک",
-   "sym": "PAXGUSDT",
+   "sym": "WBETHUSDT",
    "tf": "15m",
    "stage": "SIGNAL",
    "dir": "SHORT",
@@ -1840,8 +2080,8 @@
    "skip": null,
    "lastClose": 1797930900000,
    "ob": {
-    "low": 153.29,
-    "high": 154
+    "low": 1644.14,
+    "high": 1645.04
    },
    "choch": 0,
    "barsAgo": 9,
@@ -1859,9 +2099,9 @@
    "elite": true,
    "learning": {
     "verdict": "good",
-    "n": 362,
-    "hit": 34.0,
-    "ev": 0.095
+    "n": 26287,
+    "hit": 32.7,
+    "ev": 0.06
    },
    "trend4": "range",
    "trend1": "range",
@@ -1898,19 +2138,19 @@
   {
    "strategy": "ibs",
    "strategyName": "IBS + پولبک",
-   "sym": "FXSUSDT",
+   "sym": "USDSUSDT",
    "tf": "15m",
    "stage": "SIGNAL",
-   "dir": "SHORT",
-   "entry": 0.83,
-   "sl": 0.8354989999999999,
-   "tp1": 0.8217515000000001,
-   "tp2": 0.8162525000000002,
+   "dir": "LONG",
+   "entry": 1.0009,
+   "sl": 0.9977976,
+   "tp1": 1.0055535999999998,
+   "tp2": 1.0086559999999998,
    "rr": 1.5,
-   "price": 0.83,
+   "price": 1.0009,
    "conf": null,
    "ev": null,
-   "quality": 98,
+   "quality": 72,
    "visits": null,
    "depth": null,
    "exited": false,
@@ -1925,62 +2165,49 @@
    "goOnFirst": false,
    "waitReason": null,
    "skip": null,
-   "lastClose": 1768271400000,
+   "lastClose": 1797930000000,
    "ob": {
-    "low": 0.818,
-    "high": 0.833
+    "low": 1.0008,
+    "high": 1.0009
    },
-   "choch": 1,
-   "barsAgo": 13,
+   "choch": 0,
+   "barsAgo": 25,
    "inOB": 1,
    "nearOB": 0,
-   "learned": {
-    "boost": 0.084,
-    "rules": [
-     {
-      "rule": "شورت خلاف بیت‌کوین",
-      "delta": 0.257
-     },
-     {
-      "rule": "CHOCH دارد",
-      "delta": -0.173
-     }
-    ]
-   },
    "elite": false,
    "learning": {
     "verdict": "good",
-    "n": 26287,
-    "hit": 32.7,
-    "ev": 0.06
+    "n": 26428,
+    "hit": 34.4,
+    "ev": 0.121
    },
-   "trend4": "range",
-   "trend1": "down",
+   "trend4": "up",
+   "trend1": "up",
    "trend_mode": "with-trend",
    "liq_map": {
     "magnet": "balanced",
     "above": [
      {
-      "price": 0.83083,
-      "pct_away": 0.1,
-      "score": 54
+      "price": 1.0119099,
+      "pct_away": 1.1,
+      "score": 44
      },
      {
-      "price": 0.83415,
-      "pct_away": 0.5,
-      "score": 35
+      "price": 1.0219189,
+      "pct_away": 2.1,
+      "score": 100
      }
     ],
     "below": [
      {
-      "price": 0.82751,
-      "pct_away": -0.3,
-      "score": 39
+      "price": 0.9918919,
+      "pct_away": -0.9,
+      "score": 44
      },
      {
-      "price": 0.82585,
-      "pct_away": -0.5,
-      "score": 53
+      "price": 0.9818829,
+      "pct_away": -1.9,
+      "score": 100
      }
     ]
    },
@@ -2113,10 +2340,10 @@
    "tf": "5m",
    "stage": "WATCH",
    "dir": "SHORT",
-   "entry": 146.42,
-   "sl": 146.88934999999998,
-   "tp1": 145.71597500000001,
-   "tp2": 145.246625,
+   "entry": 146.51,
+   "sl": 147.03979999999999,
+   "tp1": 145.7153,
+   "tp2": 145.1855,
    "rr": 1.5,
    "price": 146.14,
    "conf": null,
@@ -2138,8 +2365,8 @@
    "skip": "روند ۴س/۱س خواندنی نیست (RuntimeError) — دادهٔ ناقص = NO_SIGNAL (قانون ۱)",
    "lastClose": 1797931500000,
    "ob": {
-    "low": 146.39,
-    "high": 146.45
+    "low": 146.42,
+    "high": 146.6
    },
    "choch": 1,
    "barsAgo": 16,
@@ -2264,8 +2491,8 @@
    "skip": "خلاف روند ۴س (down) و تأییدیه ناقص است — غایب: inOB, choch, quality>=70 · محاسبه‌نشده: swept, fvg → NO_SIGNAL (قانون: خلاف روند فقط با تمام تأییدیه‌ها؛ شاهدِ محاسبه‌نشده = دادهٔ ناموجود، قانون ۱)",
    "lastClose": 1797931500000,
    "ob": {
-    "low": 0.0814,
-    "high": 0.0819
+    "low": 0.0568,
+    "high": 0.05686
    },
    "choch": 0,
    "barsAgo": 7,
@@ -2273,10 +2500,10 @@
    "nearOB": 1,
    "elite": false,
    "learning": {
-    "verdict": "bad",
-    "n": 231,
-    "hit": 27.7,
-    "ev": -0.134
+    "verdict": "good",
+    "n": 39,
+    "hit": 43.6,
+    "ev": 0.321
    },
    "trend4": "down",
    "trend1": "up",
@@ -3132,7 +3359,7 @@
   {
    "strategy": "ibs",
    "strategyName": "IBS + پولبک",
-   "sym": "USD1USDT",
+   "sym": "ARUSDT",
    "tf": "15m",
    "stage": "WATCH",
    "dir": "SHORT",
@@ -3220,8 +3447,8 @@
    "skip": "خلاف روند ۴س (up) و تأییدیه ناقص است — غایب: choch · محاسبه‌نشده: swept, fvg → NO_SIGNAL (قانون: خلاف روند فقط با تمام تأییدیه‌ها؛ شاهدِ محاسبه‌نشده = دادهٔ ناموجود، قانون ۱)",
    "lastClose": 1797930000000,
    "ob": {
-    "low": 0.04763,
-    "high": 0.04771
+    "low": 1.997,
+    "high": 2.003
    },
    "choch": 0,
    "barsAgo": 13,
@@ -3309,16 +3536,16 @@
   {
    "strategy": "ibs",
    "strategyName": "IBS + پولبک",
-   "sym": "AVAXUSDT",
+   "sym": "PYTHUSDT",
    "tf": "15m",
    "stage": "WATCH",
    "dir": "SHORT",
-   "entry": 5.709,
-   "sl": 5.738162999999999,
-   "tp1": 5.665255500000001,
-   "tp2": 5.6360925,
+   "entry": 0.04026,
+   "sl": 0.04045098999999999,
+   "tp1": 0.039973515,
+   "tp2": 0.03978252500000001,
    "rr": 1.5,
-   "price": 5.709,
+   "price": 0.04026,
    "conf": null,
    "ev": null,
    "quality": 76,
@@ -3357,9 +3584,9 @@
    "elite": true,
    "learning": {
     "verdict": "good",
-    "n": 289,
-    "hit": 34.9,
-    "ev": 0.088
+    "n": 124,
+    "hit": 37.1,
+    "ev": 0.121
    },
    "trend4": "up",
    "trend1": "down",
@@ -4014,23 +4241,23 @@
   {
    "strategy": "ibs",
    "strategyName": "IBS + پولبک",
-   "sym": "TAOUSDT",
+   "sym": "WUSDT",
    "tf": "15m",
-   "stage": "WATCH",
+   "stage": "ARMED",
    "dir": "SHORT",
-   "entry": 166.475,
-   "sl": 167.45084999999997,
-   "tp1": 165.01122500000002,
-   "tp2": 164.03537500000004,
+   "entry": 0.006087,
+   "sl": 0.006125320999999999,
+   "tp1": 0.0060295185000000025,
+   "tp2": 0.005991197500000005,
    "rr": 1.5,
    "price": 167.16,
    "conf": null,
    "ev": null,
-   "quality": 64,
+   "quality": 94,
    "visits": null,
    "depth": null,
    "exited": false,
-   "inside": false,
+   "inside": true,
    "fvg": false,
    "level": null,
    "channel": null,
@@ -4403,23 +4630,23 @@
   {
    "strategy": "ibs",
    "strategyName": "IBS + پولبک",
-   "sym": "OMNIUSDT",
+   "sym": "JSTUSDT",
    "tf": "15m",
    "stage": "ARMED",
    "dir": "LONG",
-   "entry": 3.92,
-   "sl": 3.89827,
-   "tp1": 3.9525949999999996,
-   "tp2": 3.9743249999999994,
+   "entry": 0.16136,
+   "sl": 0.16082607000000002,
+   "tp1": 0.16216089499999997,
+   "tp2": 0.162694825,
    "rr": 1.5,
-   "price": 3.92,
+   "price": 0.16166,
    "conf": null,
    "ev": null,
-   "quality": 100,
+   "quality": 64,
    "visits": null,
    "depth": null,
    "exited": false,
-   "inside": true,
+   "inside": false,
    "fvg": false,
    "level": null,
    "channel": null,
@@ -4429,64 +4656,54 @@
    "thin": null,
    "goOnFirst": false,
    "waitReason": null,
-   "skip": "قانون تأییدشدهٔ بک‌تست منفی است (-0.17R: CHOCH دارد)",
-   "lastClose": 1759113000000,
+   "skip": "اتاق یادگیری مخالف است — 39 مورد مشابه، برد 30.8٪، انتظار -0.05R",
+   "lastClose": 1797929100000,
    "ob": {
-    "low": 3.91,
-    "high": 3.93
+    "low": 0.16131,
+    "high": 0.16141
    },
-   "choch": 1,
-   "barsAgo": 11,
-   "inOB": 1,
-   "nearOB": 0,
-   "learned": {
-    "boost": -0.173,
-    "rules": [
-     {
-      "rule": "CHOCH دارد",
-      "delta": -0.173
-     }
-    ]
-   },
+   "choch": 0,
+   "barsAgo": 6,
+   "inOB": 0,
+   "nearOB": 1,
    "elite": false,
    "learning": {
-    "verdict": "good",
-    "n": 26428,
-    "hit": 34.4,
-    "ev": 0.121
+    "verdict": "bad",
+    "n": 39,
+    "hit": 30.8,
+    "ev": -0.051
    },
-   "rule_vetoed": true,
-   "trend4": "up",
-   "trend1": "range",
+   "trend4": "range",
+   "trend1": "up",
    "trend_mode": "with-trend",
    "liq_map": {
     "magnet": "balanced",
     "above": [
      {
-      "price": 3.92392,
-      "pct_away": 0.1,
-      "score": 92
+      "price": 0.16311494,
+      "pct_away": 0.9,
+      "score": 50
      },
      {
-      "price": 3.93176,
-      "pct_away": 0.3,
-      "score": 78
+      "price": 0.1640849,
+      "pct_away": 1.5,
+      "score": 39
      }
     ],
     "below": [
      {
-      "price": 3.90824,
-      "pct_away": -0.3,
-      "score": 84
+      "price": 0.15988174,
+      "pct_away": -1.1,
+      "score": 48
      },
      {
-      "price": 3.9004,
-      "pct_away": -0.5,
-      "score": 50
+      "price": 0.15858846,
+      "pct_away": -1.9,
+      "score": 37
      }
     ]
    },
-   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +0.1٪ (شدت 92) · پایین در -0.3٪ (شدت 84)"
+   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +0.9٪ (شدت 50) · پایین در -1.1٪ (شدت 48)"
   },
   {
    "strategy": "ibs",
@@ -4583,10 +4800,10 @@
    "tf": "15m",
    "stage": "WATCH",
    "dir": "LONG",
-   "entry": 0.02685,
-   "sl": 0.02675948,
-   "tp1": 0.02698578,
-   "tp2": 0.027076299999999998,
+   "entry": 0.1387,
+   "sl": 0.1379848,
+   "tp1": 0.13977279999999997,
+   "tp2": 0.140488,
    "rr": 1.5,
    "price": 0.02694,
    "conf": null,
@@ -4608,8 +4825,8 @@
    "skip": "خلاف روند ۱س (down) و تأییدیه ناقص است — غایب: inOB · محاسبه‌نشده: swept, fvg → NO_SIGNAL (قانون: خلاف روند فقط با تمام تأییدیه‌ها؛ شاهدِ محاسبه‌نشده = دادهٔ ناموجود، قانون ۱)",
    "lastClose": 1797930900000,
    "ob": {
-    "low": 0.02684,
-    "high": 0.02686
+    "low": 0.99963,
+    "high": 0.99965
    },
    "choch": 1,
    "barsAgo": 30,
@@ -4626,96 +4843,107 @@
    },
    "elite": false,
    "learning": {
-    "verdict": "good",
-    "n": 36,
-    "hit": 38.9,
-    "ev": 0.222
+    "verdict": "flat",
+    "n": 594,
+    "hit": 0.0,
+    "ev": 0.0
    },
    "rule_vetoed": true,
-   "trend4": "range",
-   "trend1": "down",
-   "trend_mode": "counter-blocked"
+   "trend4": "up",
+   "trend1": "up",
+   "trend_mode": "with-trend",
+   "liq_map": {
+    "magnet": "balanced",
+    "above": [
+     {
+      "price": 1.00891928,
+      "pct_away": 0.9,
+      "score": 42
+     },
+     {
+      "price": 1.01891848,
+      "pct_away": 1.9,
+      "score": 63
+     }
+    ],
+    "below": [
+     {
+      "price": 0.98892088,
+      "pct_away": -1.1,
+      "score": 42
+     },
+     {
+      "price": 0.98092152,
+      "pct_away": -1.9,
+      "score": 47
+     }
+    ]
+   },
+   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +0.9٪ (شدت 42) · پایین در -1.1٪ (شدت 42)"
   },
   {
-   "strategy": "smc",
-   "strategyName": "کانال + اردر بلاک",
-   "sym": "EOSUSDT",
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "CFXUSDT",
    "tf": "15m",
    "stage": "WATCH",
    "dir": "LONG",
-   "entry": 0.7747,
-   "sl": 0.7625848571428572,
-   "tp1": 0.7965072571428572,
-   "tp2": 0.8139530628571429,
-   "rr": 1.8,
-   "price": 0.7747,
-   "conf": 41,
-   "ev": 0.1547557525033565,
-   "quality": 63,
-   "visits": 1,
-   "depth": 5,
-   "exited": true,
+   "entry": 0.02826,
+   "sl": 0.028145310000000003,
+   "tp1": 0.028432034999999994,
+   "tp2": 0.028546724999999995,
+   "rr": 1.5,
+   "price": 0.02819,
+   "conf": null,
+   "ev": null,
+   "quality": 86,
+   "visits": null,
+   "depth": null,
+   "exited": false,
    "inside": false,
-   "fvg": true,
+   "fvg": false,
    "level": null,
-   "channel": {
-    "dir": "صعودی",
-    "drift": 5.8,
-    "posPct": 38
-   },
-   "adx": 54.3,
-   "room": {
-    "r": 0.32,
-    "blocker": "اردر بلاک مقابل"
-   },
-   "swept": {
-    "n": 2
-   },
-   "thin": {
-    "insideRatio": 0.21,
-    "volRatio": 1.13
-   },
-   "goOnFirst": true,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
    "waitReason": null,
-   "skip": "خلاف روند ۴س (down) و تأییدیه ناقص است — غایب: inOB, quality>=70 · محاسبه‌نشده: choch → NO_SIGNAL (قانون: خلاف روند فقط با تمام تأییدیه‌ها؛ شاهدِ محاسبه‌نشده = دادهٔ ناموجود، قانون ۱)",
-   "lastClose": 1748226600000,
+   "skip": "هر دو تایم بالا خلاف LONG است (۴س=down، ۱س=down) — وتوی مطلق؛ تایم پایین حق نقض ساختار بالا را ندارد (قانون ۲)",
+   "lastClose": 1797930000000,
    "ob": {
-    "low": 0.764,
-    "high": 0.7682
+    "low": 0.02823,
+    "high": 0.02829
    },
+   "choch": 1,
+   "barsAgo": 20,
+   "inOB": 0,
+   "nearOB": 1,
    "learned": {
-    "boost": -0.513,
+    "boost": -0.173,
     "rules": [
      {
-      "rule": "لانگ همسو با بیت‌کوین",
-      "delta": -0.409
-     },
-     {
-      "rule": "بیت‌کوین صعودی",
-      "delta": -0.344
-     },
-     {
-      "rule": "جای حرکت کمتر از ۱ برابر",
-      "delta": 0.24
+      "rule": "CHOCH دارد",
+      "delta": -0.173
      }
     ]
    },
    "elite": false,
    "learning": {
-    "verdict": "good",
-    "n": 4303,
-    "hit": 30.4,
-    "ev": 0.279
+    "verdict": "bad",
+    "n": 30,
+    "hit": 23.3,
+    "ev": -0.283
    },
-   "rule_vetoed": true,
    "trend4": "down",
-   "trend1": "up",
-   "trend_mode": "counter-blocked"
+   "trend1": "down",
+   "trend_mode": "hard-veto"
   },
   {
    "strategy": "smc",
    "strategyName": "کانال + اردر بلاک",
-   "sym": "WLDUSDT",
+   "sym": "STOUSDT",
    "tf": "15m",
    "stage": "ARMED",
    "dir": "LONG",
@@ -4727,15 +4955,15 @@
    "price": 0.2525,
    "conf": 41,
    "ev": 0.1547557525033565,
-   "quality": 59,
+   "quality": 81,
    "visits": 1,
-   "depth": 16,
+   "depth": 100,
    "exited": true,
    "inside": false,
    "fvg": true,
    "level": {
     "type": "S",
-    "touches": 3
+    "touches": 6
    },
    "channel": {
     "dir": "خنثی",
@@ -4759,8 +4987,8 @@
    "skip": "قانون تأییدشدهٔ بک‌تست منفی است (-0.51R: لانگ همسو با بیت‌کوین، بیت‌کوین صعودی)",
    "lastClose": 1797930000000,
    "ob": {
-    "low": 0.2395,
-    "high": 0.242
+    "low": 0.01579,
+    "high": 0.01598
    },
    "learned": {
     "boost": -0.513,
@@ -4782,13 +5010,13 @@
    "elite": false,
    "learning": {
     "verdict": "good",
-    "n": 99,
-    "hit": 31.3,
-    "ev": 0.467
+    "n": 12,
+    "hit": 33.3,
+    "ev": 0.054
    },
    "rule_vetoed": true,
-   "trend4": "range",
-   "trend1": "range",
+   "trend4": "up",
+   "trend1": "up",
    "trend_mode": "with-trend",
    "liq_map": {
     "magnet": "below",
@@ -5563,8 +5791,8 @@
    "skip": null,
    "lastClose": 1797931500000,
    "ob": {
-    "low": 0.03866,
-    "high": 0.03895
+    "low": 0.01656,
+    "high": 0.01658
    },
    "choch": 0,
    "barsAgo": 32,
@@ -5581,16 +5809,16 @@
    },
    "elite": true,
    "learning": {
-    "verdict": "good",
-    "n": 70,
-    "hit": 34.3,
-    "ev": 0.086
+    "verdict": "flat",
+    "n": 103,
+    "hit": 31.1,
+    "ev": -0.039
    },
    "trend4": "down",
    "trend1": "range",
    "trend_mode": "with-trend",
    "liq_map": {
-    "magnet": "balanced",
+    "magnet": "below",
     "above": [
      {
       "price": 0.03934931,
@@ -5708,16 +5936,277 @@
   {
    "strategy": "ibs",
    "strategyName": "IBS + پولبک",
-   "sym": "BSWUSDT",
+   "sym": "APEUSDT",
    "tf": "5m",
    "stage": "ARMED",
    "dir": "SHORT",
-   "entry": 0.012549999999999999,
-   "sl": 0.012738099999999999,
-   "tp1": 0.012267849999999999,
-   "tp2": 0.012079749999999998,
+   "entry": 0.04815,
+   "sl": 0.048344599999999995,
+   "tp1": 0.0478581,
+   "tp2": 0.04766350000000001,
    "rr": 1.5,
-   "price": 0.0113,
+   "price": 0.0495,
+   "conf": null,
+   "ev": null,
+   "quality": 52,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": null,
+   "lastClose": 1797931200000,
+   "ob": {
+    "low": 0.0481,
+    "high": 0.0482
+   },
+   "choch": 0,
+   "barsAgo": 33,
+   "inOB": 0,
+   "nearOB": 0,
+   "learned": {
+    "boost": 0.257,
+    "rules": [
+     {
+      "rule": "شورت خلاف بیت‌کوین",
+      "delta": 0.257
+     }
+    ]
+   },
+   "elite": true,
+   "learning": {
+    "verdict": "flat",
+    "n": 16,
+    "hit": 31.2,
+    "ev": -0.031
+   },
+   "trend4": "down",
+   "trend1": "down",
+   "trend_mode": "with-trend",
+   "liq_map": {
+    "magnet": "below",
+    "above": [
+     {
+      "price": 0.0496485,
+      "pct_away": 0.3,
+      "score": 47
+     },
+     {
+      "price": 0.0500445,
+      "pct_away": 1.1,
+      "score": 96
+     }
+    ],
+    "below": [
+     {
+      "price": 0.0490545,
+      "pct_away": -0.9,
+      "score": 71
+     },
+     {
+      "price": 0.0486585,
+      "pct_away": -1.7,
+      "score": 37
+     }
+    ]
+   },
+   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +0.3٪ (شدت 47) · پایین در -0.9٪ (شدت 71) — آهن‌ربای لیکویید هم‌جهت فروش"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "FORMUSDT",
+   "tf": "5m",
+   "stage": "ARMED",
+   "dir": "SHORT",
+   "entry": 0.11044999999999999,
+   "sl": 0.1109318,
+   "tp1": 0.10972729999999999,
+   "tp2": 0.10924549999999998,
+   "rr": 1.5,
+   "price": 0.1252,
+   "conf": null,
+   "ev": null,
+   "quality": 52,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": null,
+   "lastClose": 1797931200000,
+   "ob": {
+    "low": 0.1103,
+    "high": 0.1106
+   },
+   "choch": 0,
+   "barsAgo": 33,
+   "inOB": 0,
+   "nearOB": 0,
+   "learned": {
+    "boost": 0.257,
+    "rules": [
+     {
+      "rule": "شورت خلاف بیت‌کوین",
+      "delta": 0.257
+     }
+    ]
+   },
+   "elite": true,
+   "learning": {
+    "verdict": "bad",
+    "n": 31,
+    "hit": 12.9,
+    "ev": -0.581
+   },
+   "trend4": "range",
+   "trend1": "down",
+   "trend_mode": "with-trend",
+   "liq_map": {
+    "magnet": "balanced",
+    "above": [
+     {
+      "price": 0.1268276,
+      "pct_away": 1.3,
+      "score": 46
+     },
+     {
+      "price": 0.1273284,
+      "pct_away": 1.7,
+      "score": 58
+     }
+    ],
+    "below": [
+     {
+      "price": 0.1248244,
+      "pct_away": -0.3,
+      "score": 46
+     },
+     {
+      "price": 0.124574,
+      "pct_away": -0.5,
+      "score": 91
+     }
+    ]
+   },
+   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +1.3٪ (شدت 46) · پایین در -0.3٪ (شدت 46)"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "WIFUSDT",
+   "tf": "5m",
+   "stage": "ARMED",
+   "dir": "SHORT",
+   "entry": 0.10615,
+   "sl": 0.10651859999999999,
+   "tp1": 0.1055971,
+   "tp2": 0.1052285,
+   "rr": 1.5,
+   "price": 0.107,
+   "conf": null,
+   "ev": null,
+   "quality": 52,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": null,
+   "lastClose": 1797931200000,
+   "ob": {
+    "low": 0.1061,
+    "high": 0.1062
+   },
+   "choch": 0,
+   "barsAgo": 39,
+   "inOB": 0,
+   "nearOB": 0,
+   "learned": {
+    "boost": 0.257,
+    "rules": [
+     {
+      "rule": "شورت خلاف بیت‌کوین",
+      "delta": 0.257
+     }
+    ]
+   },
+   "elite": true,
+   "learning": {
+    "verdict": "flat",
+    "n": 31,
+    "hit": 32.3,
+    "ev": 0.032
+   },
+   "trend4": "range",
+   "trend1": "down",
+   "trend_mode": "with-trend",
+   "liq_map": {
+    "magnet": "balanced",
+    "above": [
+     {
+      "price": 0.108177,
+      "pct_away": 1.1,
+      "score": 36
+     },
+     {
+      "price": 0.108605,
+      "pct_away": 1.5,
+      "score": 36
+     }
+    ],
+    "below": [
+     {
+      "price": 0.106893,
+      "pct_away": -0.1,
+      "score": 51
+     },
+     {
+      "price": 0.106679,
+      "pct_away": -0.3,
+      "score": 36
+     }
+    ]
+   },
+   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +1.1٪ (شدت 36) · پایین در -0.1٪ (شدت 51)"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "BNXUSDT",
+   "tf": "5m",
+   "stage": "WATCH",
+   "dir": "SHORT",
+   "entry": 1.9295,
+   "sl": 1.9826300999999997,
+   "tp1": 1.8498048500000004,
+   "tp2": 1.7966747500000007,
+   "rr": 1.5,
+   "price": 1.7556,
    "conf": null,
    "ev": null,
    "quality": 56,
@@ -5734,14 +6223,14 @@
    "thin": null,
    "goOnFirst": false,
    "waitReason": "قیمت هنوز به باکس نرسیده",
-   "skip": null,
-   "lastClose": 1751597400000,
+   "skip": "هر دو تایم بالا خلاف SHORT است (۴س=up، ۱س=up) — وتوی مطلق؛ تایم پایین حق نقض ساختار بالا را ندارد (قانون ۲)",
+   "lastClose": 1742266200000,
    "ob": {
-    "low": 0.0124,
-    "high": 0.0127
+    "low": 1.8823,
+    "high": 1.9767
    },
    "choch": 0,
-   "barsAgo": 7,
+   "barsAgo": 1,
    "inOB": 0,
    "nearOB": 0,
    "learned": {
@@ -5760,32 +6249,564 @@
     "hit": null,
     "ev": null
    },
-   "trend4": "down",
+   "trend4": "up",
+   "trend1": "up",
+   "trend_mode": "hard-veto"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "STRKUSDT",
+   "tf": "5m",
+   "stage": "WATCH",
+   "dir": "SHORT",
+   "entry": 0.04798,
+   "sl": 0.04814399999999999,
+   "tp1": 0.04773400000000001,
+   "tp2": 0.04757000000000003,
+   "rr": 1.5,
+   "price": 0.04686,
+   "conf": null,
+   "ev": null,
+   "quality": 56,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": "خلاف روند ۴س (up) و تأییدیه ناقص است — غایب: inOB, choch, quality>=70 · محاسبه‌نشده: swept, fvg → NO_SIGNAL (قانون: خلاف روند فقط با تمام تأییدیه‌ها؛ شاهدِ محاسبه‌نشده = دادهٔ ناموجود، قانون ۱)",
+   "lastClose": 1797931200000,
+   "ob": {
+    "low": 0.04796,
+    "high": 0.048
+   },
+   "choch": 0,
+   "barsAgo": 8,
+   "inOB": 0,
+   "nearOB": 0,
+   "learned": {
+    "boost": 0.257,
+    "rules": [
+     {
+      "rule": "شورت خلاف بیت‌کوین",
+      "delta": 0.257
+     }
+    ]
+   },
+   "elite": true,
+   "learning": {
+    "verdict": "flat",
+    "n": 140,
+    "hit": 33.6,
+    "ev": 0.039
+   },
+   "trend4": "up",
    "trend1": "down",
+   "trend_mode": "counter-blocked"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "DARUSDT",
+   "tf": "5m",
+   "stage": "WATCH",
+   "dir": "SHORT",
+   "entry": 0.00015051000000000002,
+   "sl": 0.00015109192,
+   "tp1": 0.00014963712000000005,
+   "tp2": 0.0001490552000000001,
+   "rr": 1.5,
+   "price": 0.0001515,
+   "conf": null,
+   "ev": null,
+   "quality": 78,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": "خلاف روند ۴س (up) و تأییدیه ناقص است — غایب: inOB · محاسبه‌نشده: swept, fvg → NO_SIGNAL (قانون: خلاف روند فقط با تمام تأییدیه‌ها؛ شاهدِ محاسبه‌نشده = دادهٔ ناموجود، قانون ۱)",
+   "lastClose": 1797931200000,
+   "ob": {
+    "low": 0.00015038,
+    "high": 0.00015064
+   },
+   "choch": 1,
+   "barsAgo": 14,
+   "inOB": 0,
+   "nearOB": 0,
+   "learned": {
+    "boost": 0.084,
+    "rules": [
+     {
+      "rule": "شورت خلاف بیت‌کوین",
+      "delta": 0.257
+     },
+     {
+      "rule": "CHOCH دارد",
+      "delta": -0.173
+     }
+    ]
+   },
+   "elite": false,
+   "learning": {
+    "verdict": "thin",
+    "n": 0,
+    "hit": null,
+    "ev": null
+   },
+   "trend4": "up",
+   "trend1": "range",
+   "trend_mode": "counter-blocked"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "CRWVBUSDT",
+   "tf": "5m",
+   "stage": "WATCH",
+   "dir": "SHORT",
+   "entry": 53.65,
+   "sl": 53.85106999999999,
+   "tp1": 53.34839500000001,
+   "tp2": 53.14732500000001,
+   "rr": 1.5,
+   "price": 52.8,
+   "conf": null,
+   "ev": null,
+   "quality": 70,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": "خلاف روند ۴س (up) و تأییدیه ناقص است — غایب: inOB · محاسبه‌نشده: swept, fvg → NO_SIGNAL (قانون: خلاف روند فقط با تمام تأییدیه‌ها؛ شاهدِ محاسبه‌نشده = دادهٔ ناموجود، قانون ۱)",
+   "lastClose": 1797931200000,
+   "ob": {
+    "low": 53.61,
+    "high": 53.69
+   },
+   "choch": 1,
+   "barsAgo": 48,
+   "inOB": 0,
+   "nearOB": 0,
+   "learned": {
+    "boost": 0.084,
+    "rules": [
+     {
+      "rule": "شورت خلاف بیت‌کوین",
+      "delta": 0.257
+     },
+     {
+      "rule": "CHOCH دارد",
+      "delta": -0.173
+     }
+    ]
+   },
+   "elite": false,
+   "learning": {
+    "verdict": "good",
+    "n": 15,
+    "hit": 40.0,
+    "ev": 0.533
+   },
+   "trend4": "up",
+   "trend1": "down",
+   "trend_mode": "counter-blocked"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "MOVRUSDT",
+   "tf": "5m",
+   "stage": "ARMED",
+   "dir": "SHORT",
+   "entry": 0.12090000000000001,
+   "sl": 0.12226569999999998,
+   "tp1": 0.11885145000000005,
+   "tp2": 0.11748575000000008,
+   "rr": 1.5,
+   "price": 0.1162,
+   "conf": null,
+   "ev": null,
+   "quality": 78,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": null,
+   "lastClose": 1797931200000,
+   "ob": {
+    "low": 0.1199,
+    "high": 0.1219
+   },
+   "choch": 1,
+   "barsAgo": 18,
+   "inOB": 0,
+   "nearOB": 0,
+   "learned": {
+    "boost": 0.084,
+    "rules": [
+     {
+      "rule": "شورت خلاف بیت‌کوین",
+      "delta": 0.257
+     },
+     {
+      "rule": "CHOCH دارد",
+      "delta": -0.173
+     }
+    ]
+   },
+   "elite": false,
+   "learning": {
+    "verdict": "good",
+    "n": 69,
+    "hit": 42.0,
+    "ev": 0.37
+   },
+   "trend4": "down",
+   "trend1": "range",
+   "trend_mode": "with-trend",
+   "liq_map": {
+    "magnet": "balanced",
+    "above": [
+     {
+      "price": 0.116781,
+      "pct_away": 0.5,
+      "score": 59
+     },
+     {
+      "price": 0.1170134,
+      "pct_away": 0.7,
+      "score": 57
+     }
+    ],
+    "below": [
+     {
+      "price": 0.1158514,
+      "pct_away": -0.3,
+      "score": 51
+     },
+     {
+      "price": 0.1137598,
+      "pct_away": -2.1,
+      "score": 54
+     }
+    ]
+   },
+   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +0.5٪ (شدت 59) · پایین در -0.3٪ (شدت 51)"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "BTCUSDT",
+   "tf": "5m",
+   "stage": "ARMED",
+   "dir": "LONG",
+   "entry": 44902.25,
+   "sl": 44736.387,
+   "tp1": 45151.044499999996,
+   "tp2": 45316.907499999994,
+   "rr": 1.5,
+   "price": 45596.4,
+   "conf": null,
+   "ev": null,
+   "quality": 56,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": null,
+   "lastClose": 1797930900000,
+   "ob": {
+    "low": 44871,
+    "high": 44933.5
+   },
+   "choch": 0,
+   "barsAgo": 12,
+   "inOB": 0,
+   "nearOB": 0,
+   "elite": false,
+   "learning": {
+    "verdict": "good",
+    "n": 396,
+    "hit": 41.2,
+    "ev": 0.256
+   },
+   "trend4": "up",
+   "trend1": "up",
    "trend_mode": "with-trend",
    "liq_map": {
     "magnet": "above",
     "above": [
      {
-      "price": 0.0113339,
-      "pct_away": 0.3,
-      "score": 100
+      "price": 45641.9964,
+      "pct_away": 0.1,
+      "score": 59
      },
      {
-      "price": 0.0114243,
-      "pct_away": 1.1,
-      "score": 52
+      "price": 45733.1892,
+      "pct_away": 0.3,
+      "score": 64
      }
     ],
     "below": [
      {
-      "price": 0.0112435,
-      "pct_away": -0.5,
-      "score": 72
+      "price": 45459.6108,
+      "pct_away": -0.3,
+      "score": 36
      },
      {
-      "price": 0.0111757,
-      "pct_away": -1.1,
+      "price": 45368.418,
+      "pct_away": -0.5,
+      "score": 40
+     }
+    ]
+   },
+   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +0.1٪ (شدت 59) · پایین در -0.3٪ (شدت 36) — آهن‌ربای لیکویید هم‌جهت خرید"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "NEARUSDT",
+   "tf": "5m",
+   "stage": "WATCH",
+   "dir": "LONG",
+   "entry": 2.0975,
+   "sl": 2.085724,
+   "tp1": 2.1151640000000005,
+   "tp2": 2.1269400000000007,
+   "rr": 1.5,
+   "price": 2.146,
+   "conf": null,
+   "ev": null,
+   "quality": 56,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": "خلاف روند ۱س (down) و تأییدیه ناقص است — غایب: inOB, choch, quality>=70 · محاسبه‌نشده: swept, fvg → NO_SIGNAL (قانون: خلاف روند فقط با تمام تأییدیه‌ها؛ شاهدِ محاسبه‌نشده = دادهٔ ناموجود، قانون ۱)",
+   "lastClose": 1797931200000,
+   "ob": {
+    "low": 2.092,
+    "high": 2.103
+   },
+   "choch": 0,
+   "barsAgo": 5,
+   "inOB": 0,
+   "nearOB": 0,
+   "elite": false,
+   "learning": {
+    "verdict": "good",
+    "n": 226,
+    "hit": 34.1,
+    "ev": 0.06
+   },
+   "trend4": "range",
+   "trend1": "down",
+   "trend_mode": "counter-blocked"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "DOGEUSDT",
+   "tf": "5m",
+   "stage": "ARMED",
+   "dir": "LONG",
+   "entry": 0.047095,
+   "sl": 0.04689888,
+   "tp1": 0.04738918,
+   "tp2": 0.0475853,
+   "rr": 1.5,
+   "price": 0.04775,
+   "conf": null,
+   "ev": null,
+   "quality": 56,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": null,
+   "lastClose": 1797930900000,
+   "ob": {
+    "low": 0.04704,
+    "high": 0.04715
+   },
+   "choch": 0,
+   "barsAgo": 11,
+   "inOB": 0,
+   "nearOB": 0,
+   "elite": false,
+   "learning": {
+    "verdict": "good",
+    "n": 318,
+    "hit": 34.9,
+    "ev": 0.08
+   },
+   "trend4": "up",
+   "trend1": "range",
+   "trend_mode": "with-trend",
+   "liq_map": {
+    "magnet": "balanced",
+    "above": [
+     {
+      "price": 0.04779775,
+      "pct_away": 0.1,
+      "score": 47
+     },
+     {
+      "price": 0.04789325,
+      "pct_away": 0.3,
+      "score": 44
+     }
+    ],
+    "below": [
+     {
+      "price": 0.04770225,
+      "pct_away": -0.1,
+      "score": 61
+     },
+     {
+      "price": 0.04674725,
+      "pct_away": -2.1,
+      "score": 69
+     }
+    ]
+   },
+   "liqmap_note": "🗺 خوشهٔ لیکویید بالا در +0.1٪ (شدت 47) · پایین در -0.1٪ (شدت 61)"
+  },
+  {
+   "strategy": "ibs",
+   "strategyName": "IBS + پولبک",
+   "sym": "STOUSDT",
+   "tf": "5m",
+   "stage": "ARMED",
+   "dir": "LONG",
+   "entry": 0.01602,
+   "sl": 0.01572269,
+   "tp1": 0.016465965,
+   "tp2": 0.016763274999999994,
+   "rr": 1.5,
+   "price": 0.01655,
+   "conf": null,
+   "ev": null,
+   "quality": 56,
+   "visits": null,
+   "depth": null,
+   "exited": false,
+   "inside": false,
+   "fvg": false,
+   "level": null,
+   "channel": null,
+   "adx": null,
+   "room": null,
+   "swept": null,
+   "thin": null,
+   "goOnFirst": false,
+   "waitReason": "قیمت هنوز به باکس نرسیده",
+   "skip": null,
+   "lastClose": 1797931200000,
+   "ob": {
+    "low": 0.01577,
+    "high": 0.01627
+   },
+   "choch": 0,
+   "barsAgo": 12,
+   "inOB": 0,
+   "nearOB": 0,
+   "elite": false,
+   "learning": {
+    "verdict": "thin",
+    "n": 5,
+    "hit": 20.0,
+    "ev": -0.3
+   },
+   "trend4": "up",
+   "trend1": "up",
+   "trend_mode": "with-trend",
+   "liq_map": {
+    "magnet": "balanced",
+    "above": [
+     {
+      "price": 0.01689755,
+      "pct_away": 2.1,
+      "score": 39
+     },
+     {
+      "price": 0.01696375,
+      "pct_away": 2.5,
+      "score": 95
+     }
+    ],
+    "below": [
+     {
+      "price": 0.01653345,
+      "pct_away": -0.1,
+      "score": 35
+     },
+     {
+      "price": 0.01620245,
+      "pct_away": -2.1,
       "score": 51
      }
     ]
