@@ -1,11 +1,11 @@
 {
- "probed": "2026-12-29 04:53 UTC",
+ "probed": "2026-12-30 12:18 UTC",
  "results": [
   {
    "name": "bitunix-futures",
    "url": "https://fapi.bitunix.com/api/v1/futures/market/kline?symbol=BTCUSDT&interval=15m&limit=10",
    "status": 200,
-   "ms": 469,
+   "ms": 224,
    "count": 10,
    "row_type": "dict",
    "keys": [
@@ -18,12 +18,12 @@
     "time"
    ],
    "sample": {
-    "open": "49195.1",
-    "high": "49260.6",
-    "low": "49131.3",
-    "close": "49198.6",
-    "quoteVol": "7563767.94675",
-    "baseVol": "153.7764"
+    "open": "48655.8",
+    "high": "48800",
+    "low": "48589.3",
+    "close": "48678.4",
+    "quoteVol": "13878874.46494",
+    "baseVol": "284.9776"
    },
    "time_key": "time",
    "oldest_first": false,
@@ -33,24 +33,24 @@
    "name": "bitunix-openapi",
    "url": "https://openapi.bitunix.com/api/v1/futures/market/kline?symbol=BTCUSDT&interval=15m&limit=10",
    "status": 404,
-   "error": "{\"timestamp\":\"2026-12-29T04:53:04.182+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v1/futures/market/kline\"}"
+   "error": "{\"timestamp\":\"2026-12-30T12:18:43.208+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/api/v1/futures/market/kline\"}"
   },
   {
    "name": "bingx",
    "url": "https://open-api.bingx.com/openApi/spot/v2/market/kline?symbol=BTC-USDT&interval=15m&limit=10",
    "status": 200,
-   "ms": 338,
+   "ms": 232,
    "count": 10,
    "row_type": "list",
    "fields": 8,
    "sample": [
-    1798519500000,
-    49218.87,
-    49266.05,
-    49215.9,
-    49260.75,
-    4.812799,
-    1798520399999
+    1798632900000,
+    48697.74,
+    48724.85,
+    48650.0,
+    48666.74,
+    3.911662,
+    1798633799999
    ],
    "time_key": "index 0",
    "oldest_first": false,
@@ -66,7 +66,7 @@
    "name": "htx",
    "url": "https://api.huobi.pro/market/history/kline?symbol=btcusdt&period=15min&size=10",
    "status": 200,
-   "ms": 281,
+   "ms": 159,
    "count": 10,
    "row_type": "dict",
    "keys": [
@@ -80,12 +80,12 @@
     "vol"
    ],
    "sample": {
-    "id": 1798519500,
-    "open": 49204.96,
-    "close": 49217.0,
-    "low": 49184.0,
-    "high": 49227.09,
-    "amount": 25.84994886237577
+    "id": 1798632900,
+    "open": 48661.68,
+    "close": 48631.58,
+    "low": 48620.1,
+    "high": 48689.12,
+    "amount": 12.498344
    },
    "time_key": "id",
    "oldest_first": false,
@@ -95,7 +95,7 @@
    "name": "phemex",
    "url": "https://api.phemex.com/exchange/public/md/v2/kline?symbol=sBTCUSDT&resolution=900&limit=10",
    "status": 200,
-   "ms": 362,
+   "ms": 242,
    "error": "no candle array found",
    "envelope": [
     "code",
@@ -106,8 +106,8 @@
   {
    "name": "weex",
    "url": "https://api-spot.weex.com/api/v2/market/candles?symbol=BTCUSDT&granularity=900&limit=10",
-   "status": 503,
-   "error": "<html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n</body>\r\n</html>\r\n"
+   "status": 521,
+   "error": ""
   },
   {
    "name": "cryptocompare",
@@ -119,17 +119,17 @@
    "name": "coinbase",
    "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=900",
    "status": 200,
-   "ms": 55,
+   "ms": 41,
    "count": 350,
    "row_type": "list",
    "fields": 6,
    "sample": [
-    1798519500,
-    49155.26,
-    49210.22,
-    49160.71,
-    49178.1,
-    4.71973333
+    1798632900,
+    48652.54,
+    48667.58,
+    48652.54,
+    48665.52,
+    1.3830243
    ],
    "time_key": "index 0",
    "oldest_first": false,
@@ -139,7 +139,7 @@
    "name": "kraken",
    "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSDT&interval=15",
    "status": 200,
-   "ms": 230,
+   "ms": 208,
    "error": "no candle array found",
    "envelope": [
     "error",
@@ -150,18 +150,18 @@
    "name": "kucoin",
    "url": "https://api.kucoin.com/api/v1/market/candles?type=15min&symbol=BTC-USDT",
    "status": 200,
-   "ms": 890,
+   "ms": 166,
    "count": 100,
    "row_type": "list",
    "fields": 7,
    "sample": [
-    "1798519500",
-    "49226",
-    "49257.6",
-    "49262",
-    "49218.5",
-    "5.07646872",
-    "249974.521794577"
+    "1798632900",
+    "48641.1",
+    "48587.8",
+    "48654.7",
+    "48562.8",
+    "7.67302589",
+    "372908.063463287"
    ],
    "time_key": "index 0",
    "oldest_first": false,
@@ -171,18 +171,18 @@
    "name": "okx",
    "url": "https://www.okx.com/api/v5/market/candles?instId=BTC-USDT&bar=15m&limit=10",
    "status": 200,
-   "ms": 203,
+   "ms": 159,
    "count": 10,
    "row_type": "list",
    "fields": 9,
    "sample": [
-    "1798519500000",
-    "49218.4",
-    "49262.8",
-    "49212",
-    "49253.4",
-    "11.41676033",
-    "562130.616287862"
+    "1798632900000",
+    "48700.6",
+    "48725",
+    "48649.3",
+    "48668.3",
+    "2.77434233",
+    "135080.744585513"
    ],
    "time_key": "index 0",
    "oldest_first": false,
@@ -198,18 +198,18 @@
    "name": "mexc",
    "url": "https://api.mexc.com/api/v3/klines?symbol=BTCUSDT&interval=15m&limit=10",
    "status": 200,
-   "ms": 284,
+   "ms": 252,
    "count": 10,
    "row_type": "list",
    "fields": 8,
    "sample": [
-    1798511400000,
-    "49015.31",
-    "49110.48",
-    "48965.93",
-    "49003.24",
-    "23.82434971",
-    1798512300000
+    1798624800000,
+    "48659.99",
+    "48729.32",
+    "48630.28",
+    "48682.01",
+    "14.81404844",
+    1798625700000
    ],
    "time_key": "index 0",
    "oldest_first": true,
@@ -219,18 +219,18 @@
    "name": "gate",
    "url": "https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=BTC_USDT&interval=15m&limit=10",
    "status": 200,
-   "ms": 580,
+   "ms": 526,
    "count": 10,
    "row_type": "list",
    "fields": 8,
    "sample": [
-    "1798511400",
-    "6617633.44602290",
-    "49003.9",
-    "49108.3",
-    "48967.7",
-    "49012.2",
-    "135.00610200"
+    "1798624800",
+    "2667148.28242450",
+    "48685.5",
+    "48734.4",
+    "48632.1",
+    "48652.8",
+    "54.78875700"
    ],
    "time_key": "index 0",
    "oldest_first": true,
@@ -240,18 +240,18 @@
    "name": "bitget",
    "url": "https://api.bitget.com/api/v2/spot/market/candles?symbol=BTCUSDT&granularity=15min&limit=10",
    "status": 200,
-   "ms": 258,
+   "ms": 215,
    "count": 10,
    "row_type": "list",
    "fields": 8,
    "sample": [
-    "1798511400000",
-    "49014.02",
-    "49109.99",
-    "48965.64",
-    "49005.95",
-    "12.546923",
-    "615195.10680712"
+    "1798624800000",
+    "48651.93",
+    "48738.6",
+    "48628.01",
+    "48682.09",
+    "32.695255",
+    "1591923.52216714"
    ],
    "time_key": "index 0",
    "oldest_first": true,
@@ -267,7 +267,7 @@
    "name": "lbank",
    "url": "https://api.lbkex.com/v2/kline.do?symbol=btc_usdt&size=10&type=minute15&time=1",
    "status": 200,
-   "ms": 935,
+   "ms": 765,
    "count": 10,
    "row_type": "list",
    "fields": 6,
